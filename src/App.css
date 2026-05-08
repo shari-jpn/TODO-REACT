@@ -181,4 +181,10 @@
     right: 0;
     border-right-color: var(--border);
   }
+
+}
+.mi-imagen {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
 }

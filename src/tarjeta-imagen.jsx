@@ -1,3 +1,4 @@
+import'./App.css'
 function TarjetaImagen(props) {
     return (
         <div>

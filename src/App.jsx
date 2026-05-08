@@ -24,8 +24,12 @@ function App() {
         placeholder="escribe algo"
         onChange={(e) => setNombre(e.target.value)} 
       />
-      <p>{nombre}</p>
+      <p> {nombre}</p>
 
+{/*       <img src= {reactLogo} alt='react'/>
+      <h4>logo de react</h4> */}
+
+{/*otra forma de hacerlo*/}
       <TarjetaImagen 
         titulo="Logo de React"
         src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg"
@@ -41,6 +45,7 @@ function App() {
       />
 
     </div>
+    
   )
 }
 
